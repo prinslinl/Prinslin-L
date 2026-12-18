@@ -1,0 +1,6 @@
+{
+  "name": "Foundations of Data Science Virtual Lab",
+  "description": "Interactive browser-based Python Data Science Virtual Laboratory for II Year CSE students featuring NumPy, SciPy, Pandas, Statsmodels, Matplotlib, Dataset Explorer, Visualizations, Assessments, and PDF Lab Reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
